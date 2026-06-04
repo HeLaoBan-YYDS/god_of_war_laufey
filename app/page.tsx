@@ -436,7 +436,15 @@ export default function Home() {
         </section>
 
         <section className="px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-2">
+          <div className="mx-auto max-w-7xl">
+            <SectionHeader
+              eyebrow="Release & Platforms"
+              title="Release Date & Platforms"
+            >
+              Release date status and confirmed platform availability gathered
+              from official PlayStation sources.
+            </SectionHeader>
+            <div className="grid gap-4 md:grid-cols-2">
             <Card
               id="release-date"
               className="border-border/80 bg-card/80 backdrop-blur-sm"
@@ -445,7 +453,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-ember/40 text-ember">
                   Release Date
                 </Badge>
-                <CardTitle>God of War Laufey Release Date</CardTitle>
+                <CardTitle as="h3">God of War Laufey Release Date</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p className="font-medium text-foreground">
@@ -466,7 +474,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-ice/40 text-ice">
                   Platforms
                 </Badge>
-                <CardTitle>Is God of War Laufey Coming to PS5 and PC?</CardTitle>
+                <CardTitle as="h3">Is God of War Laufey Coming to PS5 and PC?</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex flex-wrap gap-2">
@@ -484,6 +492,7 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
+          </div>
           </div>
         </section>
 
@@ -518,9 +527,9 @@ export default function Home() {
                   <Badge variant="outline" className="mb-4 border-gold/40 text-gold">
                     Official trailer placeholder
                   </Badge>
-                  <h2 className="text-2xl font-semibold text-foreground">
+                  <h3 className="text-2xl font-semibold text-foreground">
                     Watch through official PlayStation channels
-                  </h2>
+                  </h3>
                   <p className="mt-4 text-sm leading-6 text-muted-foreground">
                     This page reserves the trailer area for official media only.
                     Since official footage is available, the hub links out to
@@ -546,13 +555,21 @@ export default function Home() {
         </section>
 
         <section id="story" className="px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-2">
+          <div className="mx-auto max-w-7xl">
+            <SectionHeader
+              eyebrow="Story & Lore"
+              title="Story & Who Is Laufey"
+            >
+              Faye's journey through the Everywhen and her role in the God of War
+              universe.
+            </SectionHeader>
+            <div className="grid gap-4 md:grid-cols-2">
             <Card className="border-border/80 bg-card/80 backdrop-blur-sm">
               <CardHeader>
                 <Badge variant="outline" className="w-fit border-ember/40 text-ember">
                   Story
                 </Badge>
-                <CardTitle>God of War Laufey Story</CardTitle>
+                <CardTitle as="h3">God of War Laufey Story</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p>
@@ -575,7 +592,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-gold/40 text-gold">
                   Faye / Laufey
                 </Badge>
-                <CardTitle>Who Is Laufey in God of War?</CardTitle>
+                <CardTitle as="h3">Who Is Laufey in God of War?</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p>
@@ -591,10 +608,19 @@ export default function Home() {
               </CardContent>
             </Card>
           </div>
+          </div>
         </section>
 
         <section className="px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-2">
+          <div className="mx-auto max-w-7xl">
+            <SectionHeader
+              eyebrow="Gameplay & World"
+              title="Gameplay & The Everywhen"
+            >
+              Combat style and the mysterious realm where Faye's journey takes
+              place.
+            </SectionHeader>
+            <div className="grid gap-4 md:grid-cols-2">
             <Card
               id="gameplay"
               className="border-border/80 bg-card/80 backdrop-blur-sm"
@@ -603,7 +629,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-ice/40 text-ice">
                   Gameplay
                 </Badge>
-                <CardTitle>God of War Laufey Gameplay</CardTitle>
+                <CardTitle as="h3">God of War Laufey Gameplay</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p>
@@ -624,7 +650,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-gold/40 text-gold">
                   Everywhen
                 </Badge>
-                <CardTitle>What Is the Everywhen?</CardTitle>
+                <CardTitle as="h3">What Is the Everywhen?</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p>The Everywhen is the afterlife of the gods.</p>
@@ -636,6 +662,7 @@ export default function Home() {
                 </p>
               </CardContent>
             </Card>
+          </div>
           </div>
         </section>
 
@@ -702,13 +729,21 @@ export default function Home() {
         </section>
 
         <section className="px-4 py-16 sm:px-6 lg:px-8">
-          <div className="mx-auto grid max-w-7xl gap-4 md:grid-cols-2">
+          <div className="mx-auto max-w-7xl">
+            <SectionHeader
+              eyebrow="Changelog & References"
+              title="Update Log & Sources"
+            >
+              Transparent tracking of what changed and links to official
+              PlayStation sources.
+            </SectionHeader>
+            <div className="grid gap-4 md:grid-cols-2">
             <Card className="border-border/80 bg-card/80 backdrop-blur-sm">
               <CardHeader>
                 <Badge variant="outline" className="w-fit border-ember/40 text-ember">
                   Update Log
                 </Badge>
-                <CardTitle>Update Log</CardTitle>
+                <CardTitle as="h3">Update Log</CardTitle>
               </CardHeader>
               <CardContent className="space-y-4 text-sm leading-6 text-muted-foreground">
                 <p className="font-medium text-foreground">
@@ -730,7 +765,7 @@ export default function Home() {
                 <Badge variant="outline" className="w-fit border-ice/40 text-ice">
                   Sources
                 </Badge>
-                <CardTitle>Sources</CardTitle>
+                <CardTitle as="h3">Sources</CardTitle>
                 <CardDescription>
                   Real source links are included where official URLs are
                   available.
@@ -757,6 +792,7 @@ export default function Home() {
                 </ul>
               </CardContent>
             </Card>
+          </div>
           </div>
         </section>
 

@@ -6,7 +6,7 @@ import { siteUrl } from "@/lib/site";
 
 const geist = Geist({ subsets: ["latin"], variable: "--font-sans" });
 
-const title = "God of War Laufey News — Trailers, Release Date & Everything We Know";
+const title = "God of War Laufey: Release Date, Trailer, Gameplay, Story & Latest News";
 const description =
   "First look at Faye's journey through the Everywhen. Latest updates, official announcements, gameplay reveals, and PS5 release date. Bookmark this page.";
 

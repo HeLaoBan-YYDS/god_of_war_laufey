@@ -11,3 +11,7 @@
  GET /sitemap.xml 200 in 111ms (next.js: 88ms, application-code: 23ms)
  GET /robots.txt 200 in 151ms (next.js: 143ms, application-code: 7ms)
  GET / 200 in 257ms (next.js: 9ms, application-code: 248ms)
+✓ Compiled in 49ms
+✓ Compiled in 34ms
+ GET / 500 in 1301ms (next.js: 1146ms, application-code: 155ms)
+✓ Compiled in 151ms

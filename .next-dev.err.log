@@ -1,0 +1,112 @@
+⨯ ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  [90m494 |[0m             </[33mCard[0m>
+  [90m495 |[0m           </div>
+[31m[1m>[0m [90m496 |[0m         </section>
+  [90m    |[0m                   [31m[1m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+[31m[1m>[0m [90m497 |[0m
+  [90m    |[0m [31m[1m^[0m
+[31m[1m>[0m [90m498 |[0m         <section id=[32m"trailer"[0m className=[32m"px-4 py-16 sm:px-6 lg:px-8"[0m>
+  [90m    |[0m [31m[1m^^^^^^^^[0m
+  [90m499 |[0m           <div className=[32m"mx-auto max-w-7xl"[0m>
+  [90m500 |[0m             <[33mSectionHeader[0m eyebrow=[32m"Trailer"[0m title=[32m"God of War Laufey Trailer"[0m>
+  [90m501 |[0m               [33mThe[0m official reveal footage introduces [33mFaye[0m [36mas[0m the playable lead,
+
+Parsing ecmascript source code failed
+
+
+[browser] Uncaught Error: ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  494 |             </Card>
+  495 |           </div>
+> 496 |         </section>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 497 |
+      | ^
+> 498 |         <section id="trailer" className="px-4 py-16 sm:px-6 lg:px-8">
+      | ^^^^^^^^
+  499 |           <div className="mx-auto max-w-7xl">
+  500 |             <SectionHeader eyebrow="Trailer" title="God of War Laufey Trailer">
+  501 |               The official reveal footage introduces Faye as the playable lead,
+
+Parsing ecmascript source code failed
+
+
+    at <unknown> (Error: ./app/page.tsx:496:19)
+    at <unknown> (Error: (./app/page.tsx:496:19)
+[browser] ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  494 |             </Card>
+  495 |           </div>
+> 496 |         </section>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 497 |
+      | ^
+> 498 |         <section id="trailer" className="px-4 py-16 sm:px-6 lg:px-8">
+      | ^^^^^^^^
+  499 |           <div className="mx-auto max-w-7xl">
+  500 |             <SectionHeader eyebrow="Trailer" title="God of War Laufey Trailer">
+  501 |               The official reveal footage introduces Faye as the playable lead,
+
+Parsing ecmascript source code failed 
+    at handleErrors (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+[browser] ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  494 |             </Card>
+  495 |           </div>
+> 496 |         </section>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 497 |
+      | ^
+> 498 |         <section id="trailer" className="px-4 py-16 sm:px-6 lg:px-8">
+      | ^^^^^^^^
+  499 |           <div className="mx-auto max-w-7xl">
+  500 |             <SectionHeader eyebrow="Trailer" title="God of War Laufey Trailer">
+  501 |               The official reveal footage introduces Faye as the playable lead,
+
+Parsing ecmascript source code failed 
+    at handleErrors (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+[browser] ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  494 |             </Card>
+  495 |           </div>
+> 496 |         </section>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 497 |
+      | ^
+> 498 |         <section id="trailer" className="px-4 py-16 sm:px-6 lg:px-8">
+      | ^^^^^^^^
+  499 |           <div className="mx-auto max-w-7xl">
+  500 |             <SectionHeader eyebrow="Trailer" title="God of War Laufey Trailer">
+  501 |               The official reveal footage introduces Faye as the playable lead,
+
+Parsing ecmascript source code failed 
+    at handleErrors (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+[browser] ./app/page.tsx:496:19
+Expected '</', got 'jsx text'
+  494 |             </Card>
+  495 |           </div>
+> 496 |         </section>
+      |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 497 |
+      | ^
+> 498 |         <section id="trailer" className="px-4 py-16 sm:px-6 lg:px-8">
+      | ^^^^^^^^
+  499 |           <div className="mx-auto max-w-7xl">
+  500 |             <SectionHeader eyebrow="Trailer" title="God of War Laufey Trailer">
+  501 |               The official reveal footage introduces Faye as the playable lead,
+
+Parsing ecmascript source code failed 
+    at handleErrors (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
+    at processMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2835:28)
+    at <unknown> (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2680:13)
+    at WebSocket.handleMessage (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2325:17) (file://D:/code/God of War Laufey/.next/dev/static/chunks/node_modules_next_dist_client_16lnmlo._.js:2774:21)
