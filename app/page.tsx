@@ -20,7 +20,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button, buttonVariants } from "@/components/ui/button";
 import {
   Card,
-  CardAction,
   CardContent,
   CardDescription,
   CardHeader,
@@ -44,6 +43,7 @@ import {
   TableHeader,
   TableRow,
 } from "@/components/ui/table";
+import { TrailerVideo } from "@/components/trailer-video";
 import { cn } from "@/lib/utils";
 
 const heroImage = "/god-of-war-laufey-key-art.png";
@@ -157,15 +157,32 @@ const sources = [
 
 const faqJsonLd = {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: faqs.map((item) => ({
-    "@type": "Question",
-    name: item.question,
-    acceptedAnswer: {
-      "@type": "Answer",
-      text: item.answer,
+  "@graph": [
+    {
+      "@type": "FAQPage",
+      mainEntity: faqs.map((item) => ({
+        "@type": "Question",
+        name: item.question,
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: item.answer,
+        },
+      })),
     },
-  })),
+    {
+      "@type": "VideoObject",
+      name: "God of War Laufey — Official Gameplay Reveal Trailer",
+      description:
+        "Full gameplay reveal trailer for God of War Laufey. Watch Faye's journey through the Everywhen on PS5.",
+      thumbnailUrl: [
+        "https://godofwarlaufey.help/god-of-war-laufey-trailer.webp",
+      ],
+      embedUrl: "https://www.youtube.com/embed/HLMX2w3cwuE",
+      contentUrl: "https://www.youtube.com/watch?v=HLMX2w3cwuE",
+      uploadDate: "2025-12-13",
+      duration: "PT20M30S",
+    },
+  ],
 };
 
 function SectionHeader({
@@ -347,21 +364,25 @@ export default function Home() {
               </div>
             </div>
 
-            <Card className="border-border/80 bg-panel text-panel-foreground shadow-2xl shadow-black/30 backdrop-blur-md">
+            <Card className="overflow-hidden border-white/10 bg-white/5 shadow-2xl shadow-black/30 backdrop-blur-md">
               <CardHeader>
-                <CardTitle>Core Status</CardTitle>
+                <CardTitle as="h2">
+                  God of War Laufey — Official Gameplay Reveal Trailer
+                </CardTitle>
                 <CardDescription>
-                  Confirmed information from official PlayStation sources.
+                  Watch Faye&apos;s journey through the Everywhen. Full gameplay
+                  reveal, story details, and first look at God of War Laufey on
+                  PS5.
                 </CardDescription>
-                <CardAction>
-                  <Badge className="bg-ice text-ice-foreground">PS5</Badge>
-                </CardAction>
               </CardHeader>
               <CardContent>
-                <StatusRow label="Platform" value="PS5 Confirmed" />
-                <StatusRow label="Release Date" value="To be determined" />
-                <StatusRow label="Main Character" value="Laufey / Faye" />
-                <StatusRow label="Setting" value="The Everywhen" />
+                <TrailerVideo
+                  videoId="HLMX2w3cwuE"
+                  title="God of War Laufey — Official Gameplay Reveal Trailer"
+                  thumbnailSrc={trailerImage}
+                  thumbnailAlt="God of War Laufey gameplay reveal trailer thumbnail"
+                  duration="20:30"
+                />
               </CardContent>
             </Card>
           </div>
